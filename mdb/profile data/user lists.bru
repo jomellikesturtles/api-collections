@@ -1,0 +1,46 @@
+meta {
+  name: user lists
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/userData/{{accountId}}/list/{{listId}}
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+example {
+  name: user lists
+  
+  request: {
+    url: {{baseUrl}}/userData/{{accountId}}/list/{{listId}}
+    method: GET
+    mode: none
+  }
+  
+  response: {
+    body: {
+      type: text
+      content: '''
+        {
+            "page": 1,
+            "totalPages": 1,
+            "totalNum": 1,
+            "data": [
+                {
+                    "id": "S8LUuX53av3KzteDhwwEzyWK",
+                    "name": "Movies to watch on theatre",
+                    "description": "my description",
+                    "imagePath": "/S8LUuX53av3KzteDhwwEzyWK.jpg"
+                }
+            ]
+        }
+      '''
+    }
+  }
+}

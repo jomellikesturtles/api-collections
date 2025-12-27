@@ -1,0 +1,19 @@
+meta {
+  name: get media streams
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{e_base_url}}/mdb/media/{{g_media_id}}/streams
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  based from TMDB
+}

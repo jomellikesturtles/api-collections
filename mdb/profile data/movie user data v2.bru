@@ -1,0 +1,63 @@
+meta {
+  name: movie user data v2
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{baseUrl}}/profileData/media/579
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ~type: watchlist,list,favorite,watched
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  based from https://developers.themoviedb.org/3/movies/get-movie-account-states
+}
+
+example {
+  name: movie user data
+  
+  request: {
+    url: {{baseUrl}}/movie/{{movieId}}/profileData/{{accountId}}/
+    method: GET
+    mode: none
+  }
+  
+  response: {
+    status: {
+      code: 
+      text: 200
+    }
+  
+    body: {
+      type: text
+      content: '''
+        {
+            "id": 550,
+            "isFavorte": true,
+            "isBookmark": true,
+            "review": {
+                "rating": 8
+            },
+            "watched": {
+                "isWatched": true,
+                "progress": 48
+            },
+            "listLinkMovie": [{
+                "id": "S8LUuX53av3KzteDhwwEzyWK",
+                "name": "Movies to watch on theatre",
+                "photoUrl":"/path.jpg"
+            }]
+        }
+      '''
+    }
+  }
+}

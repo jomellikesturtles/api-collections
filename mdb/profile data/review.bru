@@ -1,0 +1,68 @@
+meta {
+  name: review
+  type: http
+  seq: 19
+}
+
+post {
+  url: {{baseUrl}}/profileData/review
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "rating":8.0,
+      "content":"hey ey hey"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
+
+example {
+  name: user watched
+  
+  request: {
+    url: {{baseUrl}}/profileData/review
+    method: GET
+    mode: json
+    headers: {
+      Content-Type: application/json
+    }
+  
+    body:json: {
+      {
+          "rating":8.0,
+          "content":"hey ey hey"
+      }
+    }
+  }
+  
+  response: {
+    status: {
+      code: 
+      text: 200
+    }
+  
+    body: {
+      type: text
+      content: '''
+        {
+            "page": 1,
+            "totalPages": 1,
+            "totalNum": 1,
+            "data": [
+                {
+                    "id": "LpwVZak5fBWaAWLABkkT88YF",
+                    "isWatched": true,
+                    "progress": 48.32,
+                    "movieId": 579
+                }
+            ]
+        }
+      '''
+    }
+  }
+}

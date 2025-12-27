@@ -1,0 +1,19 @@
+{
+  "version": "1",
+  "name": "media-gateway",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ],
+  "size": 0,
+  "filesCount": 0,
+  "protobuf": {
+    "protoFiles": [
+      {
+        "path": "../../workspaces/mdb/media-data-gateway-service/src/main/proto/HelloService.proto",
+        "type": "file"
+      }
+    ]
+  }
+}

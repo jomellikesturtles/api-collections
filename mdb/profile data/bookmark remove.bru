@@ -1,0 +1,50 @@
+meta {
+  name: bookmark remove
+  type: http
+  seq: 7
+}
+
+delete {
+  url: {{baseUrl}}/profileData/bookmark
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "tmdbId":579
+  }
+}
+
+settings {
+  encodeUrl: true
+}
+
+example {
+  name: user watched
+  
+  request: {
+    url: {{baseUrl}}/profileData/bookmark
+    method: GET
+    mode: none
+  }
+  
+  response: {
+    status: {
+      code: 
+      text: 200
+    }
+  
+    body: {
+      type: text
+      content: '''
+        {
+            // "status_message": "The item/record was created successfully.",
+            "success": true
+            // "statusCode": 1,
+            // "listId": 5861
+        }
+      '''
+    }
+  }
+}

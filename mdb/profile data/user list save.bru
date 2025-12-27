@@ -1,0 +1,58 @@
+meta {
+  name: user list save
+  type: http
+  seq: 11
+}
+
+post {
+  url: {{baseUrl}}/userData/list
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "name": "to watch this weekend",
+      "description": "SHABU salamat at hesus biyernes ulet"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
+
+example {
+  name: user watched
+  
+  request: {
+    url: {{baseUrl}}/userData/{{accountId}}/watched
+    method: GET
+    mode: none
+  }
+  
+  response: {
+    status: {
+      code: 
+      text: 200
+    }
+  
+    body: {
+      type: text
+      content: '''
+        {
+            "page": 1,
+            "totalPages": 1,
+            "totalNum": 1,
+            "data": [
+                {
+                    "id": "LpwVZak5fBWaAWLABkkT88YF",
+                    "isWatched": true,
+                    "progress": 48.32,
+                    "movieId": 579
+                }
+            ]
+        }
+      '''
+    }
+  }
+}

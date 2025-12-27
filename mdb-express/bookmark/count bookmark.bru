@@ -1,0 +1,15 @@
+meta {
+  name: count bookmark
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:{{portNumber}}/bookmark/count
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

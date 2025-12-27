@@ -1,0 +1,57 @@
+meta {
+  name: user favorite save
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/userData/favorite
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "tmdbId":280
+  }
+}
+
+settings {
+  encodeUrl: true
+}
+
+example {
+  name: user watched
+  
+  request: {
+    url: {{baseUrl}}/userData/{{accountId}}/watched
+    method: GET
+    mode: none
+  }
+  
+  response: {
+    status: {
+      code: 
+      text: 200
+    }
+  
+    body: {
+      type: text
+      content: '''
+        {
+            "page": 1,
+            "totalPages": 1,
+            "totalNum": 1,
+            "data": [
+                {
+                    "id": "LpwVZak5fBWaAWLABkkT88YF",
+                    "isWatched": true,
+                    "progress": 48.32,
+                    "movieId": 579
+                }
+            ]
+        }
+      '''
+    }
+  }
+}

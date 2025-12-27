@@ -1,0 +1,57 @@
+meta {
+  name: SAVE APPLICATION PROGRESS
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{host}}/dkyc/api/saveApplicationProgress?step=ACCOUNT_DETAILS
+  body: json
+  auth: inherit
+}
+
+params:query {
+  step: ACCOUNT_DETAILS
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+      "rootRegReferenceNo": "{{reg_reference_no}}",
+      "consent": {
+          "regReferenceNo": "{{reg_reference_no}}",
+          "consent": "Y"
+      },
+      "accountDetails": {
+          "applicationType": "IND",
+          "username": "test12",
+          "password": "test12",
+          "passwordHint": "test",
+          "passwordHintAnswer": "testing aha",
+          "tradingPIN": "123456",
+          "email": "test1@mail.com",
+          "mobileCountryCode": "+63",
+          "mobilePhoneNumber": "+639190013104",
+          "salesPersonCode": "TST",
+          "salesPerson": "test",
+          "salesPersonEmail": "test1@mail.com",
+          "regReferenceNo": "{{reg_reference_no}}"
+      },
+      "clientDetails": {},
+      "investorProfile": {},
+      "fatca": {}
+  }
+}
+
+script:pre-request {
+  var uuid = require('uuid'); 
+  var myUUID = uuid.v4();
+  bru.setEnvVar("reg_reference_no", myUUID);
+}
+
+settings {
+  encodeUrl: true
+}

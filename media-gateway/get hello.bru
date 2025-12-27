@@ -1,0 +1,21 @@
+meta {
+  name: get hello
+  type: grpc
+  seq: 1
+}
+
+grpc {
+  url: localhost:9090
+  method: /hello.HelloService/getHello
+  body: grpc
+  protoPath: ../../workspaces/mdb/media-data-gateway-service/src/main/proto/HelloService.proto
+  auth: inherit
+  methodType: unary
+}
+
+body:grpc {
+  name: message 1
+  content: '''
+    {}
+  '''
+}

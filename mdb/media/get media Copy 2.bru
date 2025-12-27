@@ -1,0 +1,19 @@
+meta {
+  name: get media Copy 2
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{e_base_url}}/media/{{g_media_id}}
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  based from TMDB
+}

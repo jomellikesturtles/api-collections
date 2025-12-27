@@ -1,0 +1,19 @@
+meta {
+  name: get media Copy_1
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/movie/{{movieId}}
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  based from TMDB
+}

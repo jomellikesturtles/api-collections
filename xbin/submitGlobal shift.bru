@@ -1,0 +1,34 @@
+meta {
+  name: submitGlobal shift
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8081/xbin_api/shift/updateGlobalShift?_csrf=4485254d-53d8-484f-a74c-7d7090afd3fc
+  body: json
+  auth: inherit
+}
+
+params:query {
+  _csrf: 4485254d-53d8-484f-a74c-7d7090afd3fc
+}
+
+body:json {
+  [
+  	{
+  		"uid":"102130",
+  		"restDays":"Sunday,everyday",
+  		"shiftType":"MORNING",
+  		"startTime":"03:00:00",
+  		"endTime":"00:00:00",
+  		"startDate":"2020-03-31",
+  		"endDate":null
+  	}
+  ]
+  
+}
+
+settings {
+  encodeUrl: true
+}

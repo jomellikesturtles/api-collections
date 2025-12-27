@@ -1,0 +1,19 @@
+meta {
+  name: GET USER LIST
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{host}}/dkyc/admin/api/getUserList
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer {{authToken}}
+}
+
+settings {
+  encodeUrl: true
+}

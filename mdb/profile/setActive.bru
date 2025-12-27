@@ -1,0 +1,26 @@
+meta {
+  name: setActive
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/profile/setActive
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "profileName": "",
+      "gravatar": ""
+  }
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  sets active profile to be in use
+}

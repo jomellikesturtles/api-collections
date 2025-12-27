@@ -1,0 +1,49 @@
+meta {
+  name: profile bookmark
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/mdb/profileData/media/1234
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  list of movies user want to watch later
+}
+
+example {
+  name: user watchlist
+  
+  request: {
+    url: {{baseUrl}}/userData/{{accountId}}/watchlist
+    method: GET
+    mode: none
+  }
+  
+  response: {
+    body: {
+      type: text
+      content: '''
+        {
+            "page": 1,
+            "totalPages": 1,
+            "totalNum": 1,
+            "data": [
+                {
+                    "id": "S8LUuX53av3KzteDhwwEzyWK",
+                    "movieId": 579,
+                    "created": "2021-01-18 16:20:05 UTC"
+                }
+            ]
+        }
+      '''
+    }
+  }
+}

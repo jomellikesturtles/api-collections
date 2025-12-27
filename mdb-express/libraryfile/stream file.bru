@@ -1,0 +1,15 @@
+meta {
+  name: stream file
+  type: http
+  seq: 5
+}
+
+get {
+  url: http://localhost:{{portNumber}}/libraryfile/all
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

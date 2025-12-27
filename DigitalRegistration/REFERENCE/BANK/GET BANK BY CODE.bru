@@ -1,0 +1,15 @@
+meta {
+  name: GET BANK BY CODE
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{host}}/dkyc/resource/api/bank/code/BDO
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

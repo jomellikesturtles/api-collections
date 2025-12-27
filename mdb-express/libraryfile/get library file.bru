@@ -1,0 +1,15 @@
+meta {
+  name: get library file
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:{{portNumber}}/libraryfile/391
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

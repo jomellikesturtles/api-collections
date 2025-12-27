@@ -1,0 +1,67 @@
+meta {
+  name: updatePreferences
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{e_base_url}}/mdb/preferences
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      
+    "language": "en",
+    "isDarkMode": true,
+    "isAutoScanEnable": true,
+    "torrentSeedRatio": 1.0,
+    "autoPlayTrailer": true,
+    "playTrailerBeforeShow": true,
+    "hotkeys": [
+      {
+        "action": "PLAY_PAUSE",
+        "key": "Space",
+        "modifier": null
+      },
+      {
+        "action": "VOLUME_UP",
+        "key": "ArrowUp",
+        "modifier": "SHIFT"
+      },
+      {
+        "action": "SEEK_FORWARD",
+        "key": "ArrowRight",
+        "modifier": null
+      }
+    ],
+    "subtitle": {
+      "enabled": true,
+      "language": "en",
+      "fontSize": 24,
+      "fontColor": "#FFFFFF",
+      "backgroundColor": "#00000080",
+      "outline": true
+    },
+    "playBack": {
+      "speed": 1.0,
+      "volume": 0.85,
+      "muted": false,
+      "quality": "1080p",
+      "skipIntroSeconds": 90
+    },
+    "autoScan": {
+      "enabled": true,
+      "intervalMinutes": 60,
+      "paths": ["media/movies"],
+      "excludedPatterns": ["**/tmp/**"],
+      "lastRunAt": "2025-09-13T10:15:30Z"
+    }
+  }
+  
+}
+
+settings {
+  encodeUrl: true
+}

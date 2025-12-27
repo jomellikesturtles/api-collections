@@ -1,0 +1,28 @@
+meta {
+  name: add library
+  type: http
+  seq: 6
+}
+
+post {
+  url: http://localhost:{{portNumber}}/libraryfile/add
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "filePath": "asd",
+      "user": "user",
+      "password": "passs",
+      "fullFilePath": "C:\\Users\\jomme\\Downloads\\old2 movies\\saving p ryanss.mp4",
+      "title": "",
+      "year": 1998,
+      "tmdbId": 124
+  }
+}
+
+settings {
+  encodeUrl: true
+  followRedirects: true
+}

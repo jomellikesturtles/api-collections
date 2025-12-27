@@ -1,0 +1,15 @@
+meta {
+  name: GET ALL BANKS
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{host}}/dkyc/resource/api/banks
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

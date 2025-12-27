@@ -1,0 +1,19 @@
+meta {
+  name: Update Submission Status
+  type: http
+  seq: 2
+}
+
+put {
+  url: {{e_host}}/dkyc/admin/api/application/refNo/e1bcedb3-7166-48fc-90da-d27a5048146f/action/approved
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{authToken}}
+}
+
+settings {
+  encodeUrl: true
+}

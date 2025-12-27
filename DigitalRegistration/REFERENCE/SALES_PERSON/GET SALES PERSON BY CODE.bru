@@ -1,0 +1,15 @@
+meta {
+  name: GET SALES PERSON BY CODE
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{host}}/dkyc/resource/api/salesPerson/code/WEB
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

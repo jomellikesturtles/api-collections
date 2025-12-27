@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "ValucareHealth",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

@@ -1,0 +1,28 @@
+meta {
+  name: system_2
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{e_base_url}}/mdb/actuator/system
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "fromDate":"2025-01-01T21:10:00.000+0800",
+      "toDate":"2025-12-12T21:10:00.000+0800",
+      "description":"you have downtime",
+      "message":"THIS IS MESSAGE"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  based from TMDB
+}

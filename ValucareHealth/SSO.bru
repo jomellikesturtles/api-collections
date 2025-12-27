@@ -1,0 +1,25 @@
+meta {
+  name: SSO
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{g_valucare_base}}/api/ssoAuthenticate
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: 20|IPmpq6YxaR7q9ceDkufawWDaRk98rl1oDGDd7Gec
+}
+
+body:json {
+  {
+      "owner_customer_id": "0102011901"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

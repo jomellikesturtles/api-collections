@@ -1,0 +1,19 @@
+meta {
+  name: beans
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{e_base_url}}/mdb/actuator/beans
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  based from TMDB
+}

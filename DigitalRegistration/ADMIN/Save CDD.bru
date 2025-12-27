@@ -1,0 +1,56 @@
+meta {
+  name: Save CDD
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{host}}/dkyc/admin/api/saveCustomerDueDiligence
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer {{authToken}}
+}
+
+body:json {
+  {
+      "cddJson": {
+          "clientName": "Keziah Elika Barrameda",
+          "countryOfOrigin": "Philippines",
+          "clientMatchSanctionList": "N",
+          "clientMatchSanctionListRemarks": "",
+          "identifiedHighNetWorth": "N",
+          "identifiedHighNetWorthRemarks": "OK",
+          "originateConductHighRiskTerritories": "N",
+          "originateConductHighRiskTerritoriesRemarks": "",
+          "countriesDeficienciesAMLCFTMeasures": "N",
+          "countriesDeficienciesAMLCFTMeasuresRemarks": "OK",
+          "drugsCountries": "N",
+          "drugsCountriesRemarks": "OK",
+          "offshoreFinancialCenters": "N",
+          "offshoreFinancialCentersRemarks": "OK",
+          "identifiedAsPEP": "N",
+          "identifiedAsPEPRemarks": "",
+          "involvedWithHighRiskIndustriesSectors": "N",
+          "involvedWithHighRiskIndustriesSectorsRemarks": "OK",
+          "involvedInCashBasedBusiness": "N",
+          "involvedInCashBasedBusinessRemarks": "OK",
+          "businessFallLegalArrangement": "N",
+          "businessFallLegalArrangementRemarks": "",
+          "additionalInformationPurposeAndIntendedBusinessRelationship": "",
+          "additionalInformationUltimateHoldingCompany": "",
+          "additionalInformationSourceOfFunds": "",
+          "justification": "",
+          "dueDiligenceConclusion": "NORMAL"
+      },
+      "clientEmail": "kvb@unicapital-inc.com",
+      "clientFullName": "Keziah Elika Barrameda",
+      "regReferenceNo": "0007d25f-df0f-4169-8d36-b8ba919f9767"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

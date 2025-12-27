@@ -1,0 +1,29 @@
+meta {
+  name: CREATE SALES PERSON ACCOUNT
+  type: http
+  seq: 11
+}
+
+post {
+  url: {{host}}/dkyc/admin/api/registerSalesPerson
+  body: json
+  auth: inherit
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{authToken}}
+}
+
+body:json {
+  {
+      "code": "MGY",
+      "email": "mgy@unicapital-inc.com",
+      "name": "MA. CONCEPCION Y. FERNANDEZ",
+      "password": "test12345"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

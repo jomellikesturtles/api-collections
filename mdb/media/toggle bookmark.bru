@@ -1,0 +1,29 @@
+meta {
+  name: toggle bookmark
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{e_base_url}}/media/78988/bookmark
+  body: json
+  auth: inherit
+}
+
+params:query {
+  ~: 
+}
+
+body:json {
+  {
+      "action":"add"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  based from TMDB
+}

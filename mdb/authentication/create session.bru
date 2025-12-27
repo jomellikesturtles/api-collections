@@ -1,0 +1,55 @@
+meta {
+  name: create session
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{e_base_url}}/basicAuthenticate
+  body: json
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  based from 
+  
+  https://developers.themoviedb.org/3/authentication/validate-request-token
+}
+
+example {
+  name: success
+  
+  request: {
+    url: {{baseUrl}}/authentication/token/validate_with_login
+    method: POST
+    mode: json
+    body:json: {
+      {
+          "username": "johnny_appleseed",
+          "password": "test123",
+          "requestToken": "1531f1a558c8357ce8990cf887ff196e8f5402ec"
+      }
+    }
+  }
+  
+  response: {
+    status: {
+      code: 
+      text: 200
+    }
+  
+    body: {
+      type: text
+      content: '''
+        {
+            "success": true,
+            "sessionId": "2629f70fb498edc263a0adb99118ac41f0053e8c"
+        }
+      '''
+    }
+  }
+}

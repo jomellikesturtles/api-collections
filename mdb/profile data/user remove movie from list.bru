@@ -1,0 +1,21 @@
+meta {
+  name: user remove movie from list
+  type: http
+  seq: 13
+}
+
+post {
+  url: {{baseUrl}}/userData/{{accountId}}/list/{{listId}}/remove
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "mediaId": 18
+  }
+}
+
+settings {
+  encodeUrl: true
+}

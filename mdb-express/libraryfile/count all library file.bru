@@ -1,0 +1,15 @@
+meta {
+  name: count all library file
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:{{portNumber}}/libraryfile/count/all
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

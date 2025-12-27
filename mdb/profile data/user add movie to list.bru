@@ -1,0 +1,22 @@
+meta {
+  name: user add movie to list
+  type: http
+  seq: 12
+}
+
+post {
+  url: {{baseUrl}}/userData/list/add
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "tmdbId": 2077,
+    "listId": 5
+  }
+}
+
+settings {
+  encodeUrl: true
+}

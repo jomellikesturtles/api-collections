@@ -1,0 +1,51 @@
+meta {
+  name: user watched
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/userData/{{accountId}}/watched
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+example {
+  name: user watched
+  
+  request: {
+    url: {{baseUrl}}/userData/{{accountId}}/watched
+    method: GET
+    mode: none
+  }
+  
+  response: {
+    status: {
+      code: 
+      text: 200
+    }
+  
+    body: {
+      type: text
+      content: '''
+        {
+            "page": 1,
+            "totalPages": 1,
+            "totalNum": 1,
+            "data": [
+                {
+                    "id": "LpwVZak5fBWaAWLABkkT88YF",
+                    "isWatched": true,
+                    "progress": 48.32,
+                    "movieId": 579
+                }
+            ]
+        }
+      '''
+    }
+  }
+}

@@ -1,0 +1,15 @@
+meta {
+  name: getAppointmentsWithinDates
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:8081/pulag/appointment/get/dates/2023-12-20/2024-12-20
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

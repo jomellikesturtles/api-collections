@@ -1,0 +1,24 @@
+meta {
+  name: adduser
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{e_pulag_host}}/pulag/user/registerUser
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+      "email" : "ADMIN",
+      "name" : "ADMIN",
+      "password" : "$uperAcess",
+      "role" : "ADMIN"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

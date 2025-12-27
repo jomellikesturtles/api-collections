@@ -1,0 +1,53 @@
+meta {
+  name: getHey
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{e_base_url}}/profile/getHey
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Basic dGVzdFVzZXI6Q01iazUwODM=
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  list of movies user want to watch later
+}
+
+example {
+  name: user watchlist
+  
+  request: {
+    url: {{baseUrl}}/userData/{{accountId}}/watchlist
+    method: GET
+    mode: none
+  }
+  
+  response: {
+    body: {
+      type: text
+      content: '''
+        {
+            "page": 1,
+            "totalPages": 1,
+            "totalNum": 1,
+            "data": [
+                {
+                    "id": "S8LUuX53av3KzteDhwwEzyWK",
+                    "movieId": 579,
+                    "created": "2021-01-18 16:20:05 UTC"
+                }
+            ]
+        }
+      '''
+    }
+  }
+}

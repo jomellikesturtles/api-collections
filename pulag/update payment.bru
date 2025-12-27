@@ -1,0 +1,27 @@
+meta {
+  name: update payment
+  type: http
+  seq: 7
+}
+
+put {
+  url: http://localhost:8081/pulag/payment/update
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "referenceNumber": "gg",
+      "accountNumber": "ss",
+      "amount": "0213",
+      "date": "2024-01-02",
+      "paymentChannel": "gcash",
+      "username": "Clark Kent",
+      "reservationId":"123"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

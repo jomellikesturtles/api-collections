@@ -1,0 +1,19 @@
+meta {
+  name: version
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{e_base_url}}/mdb/actuator/version
+  body: json
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  based from TMDB
+}

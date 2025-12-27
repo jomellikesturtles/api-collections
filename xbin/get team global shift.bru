@@ -1,0 +1,30 @@
+meta {
+  name: get team global shift
+  type: http
+  seq: 1
+}
+
+get {
+  url: localhost:8081/xbin_api/shift/getTeamGlobalShiftByMngrUid?managerUid=u64803
+  body: multipartForm
+  auth: apikey
+}
+
+params:query {
+  managerUid: u64803
+}
+
+headers {
+  Content-Type: application/json
+  ~Authorization: test
+}
+
+auth:apikey {
+  key: 
+  value: 
+  placement: header
+}
+
+settings {
+  encodeUrl: true
+}

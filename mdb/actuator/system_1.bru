@@ -1,0 +1,19 @@
+meta {
+  name: system_1
+  type: http
+  seq: 6
+}
+
+delete {
+  url: {{e_base_url}}/mdb/actuator/system
+  body: json
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  based from TMDB
+}

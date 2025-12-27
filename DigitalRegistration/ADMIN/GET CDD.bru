@@ -1,0 +1,19 @@
+meta {
+  name: GET CDD
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{e_host}}/dkyc/admin/api/getCDD/refNo/0e00e091-28c4-40df-bddb-7a1fda99d2fe
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer {{authToken}}
+}
+
+settings {
+  encodeUrl: true
+}

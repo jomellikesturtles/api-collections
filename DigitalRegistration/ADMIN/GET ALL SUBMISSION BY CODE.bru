@@ -1,0 +1,75 @@
+meta {
+  name: GET ALL SUBMISSION BY CODE
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{e_host}}/dkyc/admin/api/getSubmissionsByCode/code/MMU
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer {{authToken}}
+}
+
+settings {
+  encodeUrl: true
+}
+
+example {
+  name: GET ALL SUBMISSION BY CODE
+  
+  request: {
+    url: {{host}}/dkyc/admin/api/getSubmissionsByCode/code/WEB
+    method: GET
+    mode: none
+    headers: {
+      Authorization: Bearer {{authToken}}
+    }
+  }
+  
+  response: {
+    headers: {
+      Content-Type: application/json
+      Transfer-Encoding: chunked
+      Date: Mon, 24 Apr 2023 18:11:51 GMT
+      Keep-Alive: timeout=60
+      Connection: keep-alive
+    }
+  
+    status: {
+      code: OK
+      text: 200
+    }
+  
+    body: {
+      type: json
+      content: '''
+        [
+            {
+                "submissionId": 1,
+                "regReferenceNo": "e1bcedb3-7166-48fc-90da-d27a5048146f",
+                "email": "test@mail.com",
+                "name": "",
+                "salesPersonCode": "WEB",
+                "salesPersonEmail": "equities@unicapital-inc.com",
+                "applicationStatus": "FOR_REVIEW",
+                "submissionData": "{\"fatca\": {\"usBorn\": \"Y\", \"usPerson\": \"N\", \"usCitizen\": \"Y\", \"usResident\": \"Y\", \"regReferenceNo\": \"e1bcedb3-7166-48fc-90da-d27a5048146f\", \"usPermanentResident\": \"Y\", \"currentUsMailingAddress\": \"Y\", \"currentUsTelephoneNumber\": \"Y\", \"currentUsResidenceAddress\": \"Y\", \"haveInCaseOfOrHoldMailAddress\": \"Y\", \"issuedPowerOfAttorneyWithUSAddress\": \"Y\", \"issuedTransferFundToUSAccountMaintained\": \"Y\"}, \"consent\": {\"consent\": \"Y\", \"regReferenceNo\": \"e1bcedb3-7166-48fc-90da-d27a5048146f\"}, \"clientDetails\": {\"tin\": \"123456789000\", \"gender\": \"M\", \"lastname\": \"test\", \"firstname\": \"test\", \"accountType\": \"R\", \"civilStatus\": \"S\", \"dateOfBirth\": \"1992-07-12\", \"nationality\": \"PHILIPPINES\", \"countryOfBirth\": \"PH\", \"presentAddress\": \"BGC, Taguig\", \"regReferenceNo\": \"e1bcedb3-7166-48fc-90da-d27a5048146f\", \"employmentStatus\": \"EM\", \"mothersMaidenName\": \"test test test\", \"employmentPosition\": \"Software Engineer\", \"natureOfWorkBusiness\": \"IT\", \"presentAddressCountry\": \"PH\", \"isPermanentAddressSameWithPresent\": \"Y\", \"isMailingAddressSameWithPresentAddress\": \"N\"}, \"accountDetails\": {\"email\": \"test@mail.com\", \"password\": \"testtest12\", \"username\": \"test12\", \"tradingPIN\": \"123456\", \"salesPerson\": \"test\", \"passwordHint\": \"test\", \"regReferenceNo\": \"e1bcedb3-7166-48fc-90da-d27a5048146f\", \"applicationType\": \"IND\", \"salesPersonCode\": \"TST\", \"salesPersonEmail\": \"test@mail.com\", \"mobileCountryCode\": \"+63\", \"mobilePhoneNumber\": \"+639190013104\", \"passwordHintAnswer\": \"testing aha\"}, \"investorProfile\": {\"assets\": \"A4\", \"bankCode\": \"BDOTEST\", \"bankName\": \"BDO\", \"netWorth\": \"A4\", \"bankBranch\": \"BDO MAKATI\", \"annualIncome\": \"A4\", \"sourceOfFunds\": [\"P\"], \"regReferenceNo\": \"e1bcedb3-7166-48fc-90da-d27a5048146f\", \"bankAccountName\": \"John Doe\", \"disclosureBroker\": \"N\", \"bankAccountNumber\": \"1234567\", \"beneficiaryAddress\": \"MAKATI\", \"governmentPosition\": \"Officer In Charge\", \"beneficiaryLastname\": \"Doe\", \"investmentObjective\": [\"G\", \"Q\"], \"beneficiaryFirstname\": \"Jane\", \"beneficiaryMiddlename\": \"A\", \"governmentAgencyOffice\": \"Bureau of Immigration\", \"beneficiaryRelationship\": \"Wife\", \"disclosureListedCompany\": \"N\", \"disclosureRelatedPerson\": \"N\", \"beneficiaryContactNumber\": \"6391912345678\", \"disclosureGovernmentEmployee\": \"Y\"}, \"rootRegReferenceNo\": \"e1bcedb3-7166-48fc-90da-d27a5048146f\"}"
+            },
+            {
+                "submissionId": 2,
+                "regReferenceNo": "ac8a4b11-7961-4754-9a38-cd0adb8bd6bc",
+                "email": "test@mail.com",
+                "name": "",
+                "salesPersonCode": "WEB",
+                "salesPersonEmail": "equities@unicapital-inc.com",
+                "applicationStatus": "FOR_REVIEW",
+                "submissionData": "{\"fatca\": {\"usBorn\": \"Y\", \"usPerson\": \"N\", \"usCitizen\": \"Y\", \"usResident\": \"Y\", \"regReferenceNo\": \"928c12d0-d902-4684-8804-85bba50ffd35\", \"usPermanentResident\": \"Y\", \"currentUsMailingAddress\": \"Y\", \"currentUsTelephoneNumber\": \"Y\", \"currentUsResidenceAddress\": \"Y\", \"haveInCaseOfOrHoldMailAddress\": \"Y\", \"issuedPowerOfAttorneyWithUSAddress\": \"Y\", \"issuedTransferFundToUSAccountMaintained\": \"Y\"}, \"consent\": {\"consent\": \"Y\", \"regReferenceNo\": \"2c6c7dfb-530a-46c8-8303-808195542943\"}, \"clientDetails\": {\"tin\": \"123456789000\", \"gender\": \"M\", \"lastname\": \"test\", \"firstname\": \"test\", \"accountType\": \"R\", \"civilStatus\": \"S\", \"dateOfBirth\": \"1992-07-12\", \"nationality\": \"PHILIPPINES\", \"countryOfBirth\": \"PH\", \"presentAddress\": \"BGC, Taguig\", \"regReferenceNo\": \"41a99ba6-d2a4-48b4-91ff-0886cd183230\", \"employmentStatus\": \"EM\", \"mothersMaidenName\": \"test test test\", \"employmentPosition\": \"Software Engineer\", \"natureOfWorkBusiness\": \"IT\", \"presentAddressCountry\": \"PH\", \"isPermanentAddressSameWithPresent\": \"Y\", \"isMailingAddressSameWithPresentAddress\": \"N\"}, \"accountDetails\": {\"email\": \"test@mail.com\", \"password\": \"testtest12\", \"username\": \"test12\", \"tradingPIN\": \"123456\", \"salesPerson\": \"test\", \"passwordHint\": \"test\", \"regReferenceNo\": \"47b452d4-829a-424f-9a80-93f32c6be6cb\", \"applicationType\": \"IND\", \"salesPersonCode\": \"TST\", \"salesPersonEmail\": \"test@mail.com\", \"mobileCountryCode\": \"+63\", \"mobilePhoneNumber\": \"+639190013104\", \"passwordHintAnswer\": \"testing aha\"}, \"investorProfile\": {\"assets\": \"A4\", \"bankCode\": \"BDOTEST\", \"bankName\": \"BDO\", \"netWorth\": \"A4\", \"bankBranch\": \"BDO MAKATI\", \"annualIncome\": \"A4\", \"sourceOfFunds\": [\"P\", \"F\"], \"regReferenceNo\": \"09540a68-e4fa-4734-be3a-fbeca9986341\", \"bankAccountName\": \"John Doe\", \"disclosureBroker\": \"N\", \"bankAccountNumber\": \"1234567\", \"beneficiaryAddress\": \"MAKATI\", \"governmentPosition\": \"Officer In Charge\", \"beneficiaryLastname\": \"Doe\", \"investmentObjective\": [\"G\", \"Q\"], \"beneficiaryFirstname\": \"Jane\", \"beneficiaryMiddlename\": \"A\", \"governmentAgencyOffice\": \"Bureau of Immigration\", \"beneficiaryRelationship\": \"Wife\", \"disclosureListedCompany\": \"N\", \"disclosureRelatedPerson\": \"N\", \"beneficiaryContactNumber\": \"6391912345678\", \"disclosureGovernmentEmployee\": \"Y\"}, \"rootRegReferenceNo\": \"ac8a4b11-7961-4754-9a38-cd0adb8bd6bc\"}"
+            }
+        ]
+      '''
+    }
+  }
+}

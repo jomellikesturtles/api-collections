@@ -1,0 +1,405 @@
+meta {
+  name: GET ALL GENERAL REFERENCE
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{host}}/dkyc/resource/api/general
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+example {
+  name: GET ALL GENERAL REFERENCE
+  
+  request: {
+    url: {{host}}/dkyc/resource/api/general
+    method: GET
+    mode: none
+  }
+  
+  response: {
+    headers: {
+      Vary: Origin
+      Vary: Access-Control-Request-Method
+      Vary: Access-Control-Request-Headers
+      Content-Type: application/json
+      Transfer-Encoding: chunked
+      Date: Tue, 30 May 2023 21:21:58 GMT
+      Keep-Alive: timeout=60
+      Connection: keep-alive
+    }
+  
+    status: {
+      code: OK
+      text: 200
+    }
+  
+    body: {
+      type: json
+      content: '''
+        [
+            {
+                "id": 1,
+                "type": "CAIF_APPLICATION_TYPE",
+                "code": "IND",
+                "description": "Individual"
+            },
+            {
+                "id": 2,
+                "type": "CAIF_APPLICATION_TYPE",
+                "code": "ITF",
+                "description": "In Trusted For"
+            },
+            {
+                "id": 3,
+                "type": "CAIF_APPLICATION_TYPE",
+                "code": "JNT",
+                "description": "Joint Account"
+            },
+            {
+                "id": 4,
+                "type": "CAIF_APPLICATION_TYPE",
+                "code": "STU",
+                "description": "Student"
+            },
+            {
+                "id": 5,
+                "type": "CAIF_ACCOUNT_TYPE",
+                "code": "R",
+                "description": "Regular"
+            },
+            {
+                "id": 6,
+                "type": "CAIF_ACCOUNT_TYPE",
+                "code": "E",
+                "description": "Elite"
+            },
+            {
+                "id": 7,
+                "type": "CAIF_ACCOUNT_TYPE",
+                "code": "T",
+                "description": "Traditional"
+            },
+            {
+                "id": 8,
+                "type": "CAIF_ACCOUNT_TYPE",
+                "code": "M",
+                "description": "Margin (Subject to Approval)"
+            },
+            {
+                "id": 9,
+                "type": "CAIF_ACCOUNT_TYPE",
+                "code": "D",
+                "description": "Discretionary"
+            },
+            {
+                "id": 10,
+                "type": "CAIF_EMPLOYMENT_TYPE",
+                "code": "EM",
+                "description": "Employed (Local)"
+            },
+            {
+                "id": 11,
+                "type": "CAIF_EMPLOYMENT_TYPE",
+                "code": "SE",
+                "description": "Self-Employed"
+            },
+            {
+                "id": 12,
+                "type": "CAIF_EMPLOYMENT_TYPE",
+                "code": "OW",
+                "description": "Overseas Filipino Worker"
+            },
+            {
+                "id": 13,
+                "type": "CAIF_EMPLOYMENT_TYPE",
+                "code": "RT",
+                "description": "Retired"
+            },
+            {
+                "id": 14,
+                "type": "CAIF_EMPLOYMENT_TYPE",
+                "code": "ST",
+                "description": "Student"
+            },
+            {
+                "id": 15,
+                "type": "CAIF_EMPLOYMENT_TYPE",
+                "code": "UE",
+                "description": "Unemployed"
+            },
+            {
+                "id": 16,
+                "type": "CAIF_GENDER",
+                "code": "M",
+                "description": "Male"
+            },
+            {
+                "id": 17,
+                "type": "CAIF_GENDER",
+                "code": "F",
+                "description": "Female"
+            },
+            {
+                "id": 18,
+                "type": "CAIF_INVESTMENT_OBJECTIVE",
+                "code": "G",
+                "description": "Growth"
+            },
+            {
+                "id": 19,
+                "type": "CAIF_INVESTMENT_OBJECTIVE",
+                "code": "L",
+                "description": "Long Term Investment"
+            },
+            {
+                "id": 20,
+                "type": "CAIF_INVESTMENT_OBJECTIVE",
+                "code": "P",
+                "description": "Preservation of Capital"
+            },
+            {
+                "id": 21,
+                "type": "CAIF_INVESTMENT_OBJECTIVE",
+                "code": "Q",
+                "description": "Quick Trade"
+            },
+            {
+                "id": 22,
+                "type": "CAIF_INVESTMENT_OBJECTIVE",
+                "code": "S",
+                "description": "Speculation"
+            },
+            {
+                "id": 23,
+                "type": "CAIF_INVESTMENT_PROFILE_AMT",
+                "code": "A1",
+                "description": "Less than P500,000"
+            },
+            {
+                "id": 24,
+                "type": "CAIF_INVESTMENT_PROFILE_AMT",
+                "code": "A2",
+                "description": "P500,000 to P1 million"
+            },
+            {
+                "id": 25,
+                "type": "CAIF_INVESTMENT_PROFILE_AMT",
+                "code": "A3",
+                "description": "P1 million to P5 million"
+            },
+            {
+                "id": 26,
+                "type": "CAIF_INVESTMENT_PROFILE_AMT",
+                "code": "A4",
+                "description": "P5 million to P25 million"
+            },
+            {
+                "id": 27,
+                "type": "CAIF_INVESTMENT_PROFILE_AMT",
+                "code": "A5",
+                "description": "P25 million to P40 million"
+            },
+            {
+                "id": 28,
+                "type": "CAIF_INVESTMENT_PROFILE_AMT",
+                "code": "A6",
+                "description": "Over P40 million"
+            },
+            {
+                "id": 29,
+                "type": "CAIF_NATURE_OF_WORK",
+                "code": "AG",
+                "description": "Agriculture"
+            },
+            {
+                "id": 30,
+                "type": "CAIF_NATURE_OF_WORK",
+                "code": "FS",
+                "description": "Financial Services"
+            },
+            {
+                "id": 31,
+                "type": "CAIF_NATURE_OF_WORK",
+                "code": "GS",
+                "description": "Government Services"
+            },
+            {
+                "id": 32,
+                "type": "CAIF_NATURE_OF_WORK",
+                "code": "IM",
+                "description": "Industry/Manufacturing"
+            },
+            {
+                "id": 33,
+                "type": "CAIF_NATURE_OF_WORK",
+                "code": "IT",
+                "description": "Information Technology and Business/Knowledge"
+            },
+            {
+                "id": 34,
+                "type": "CAIF_NATURE_OF_WORK",
+                "code": "OP",
+                "description": "Other Professionals"
+            },
+            {
+                "id": 35,
+                "type": "CAIF_NATURE_OF_WORK",
+                "code": "OS",
+                "description": "Other Service Activities"
+            },
+            {
+                "id": 36,
+                "type": "CAIF_NATURE_OF_WORK",
+                "code": "PO",
+                "description": "Process Outsourcing"
+            },
+            {
+                "id": 37,
+                "type": "CAIF_SOURCE_OF_FUND",
+                "code": "F",
+                "description": "Professional Fees"
+            },
+            {
+                "id": 38,
+                "type": "CAIF_SOURCE_OF_FUND",
+                "code": "I",
+                "description": "Interest Income"
+            },
+            {
+                "id": 39,
+                "type": "CAIF_SOURCE_OF_FUND",
+                "code": "O",
+                "description": "Other"
+            },
+            {
+                "id": 40,
+                "type": "CAIF_SOURCE_OF_FUND",
+                "code": "P",
+                "description": "Pension"
+            },
+            {
+                "id": 41,
+                "type": "CAIF_SOURCE_OF_FUND",
+                "code": "R",
+                "description": "Rental Income"
+            },
+            {
+                "id": 42,
+                "type": "CAIF_SOURCE_OF_FUND",
+                "code": "S",
+                "description": "Salaries"
+            },
+            {
+                "id": 43,
+                "type": "CIVIL_STATUS",
+                "code": "M",
+                "description": "Married"
+            },
+            {
+                "id": 44,
+                "type": "CIVIL_STATUS",
+                "code": "P",
+                "description": "Separated"
+            },
+            {
+                "id": 45,
+                "type": "CIVIL_STATUS",
+                "code": "S",
+                "description": "Single"
+            },
+            {
+                "id": 46,
+                "type": "CIVIL_STATUS",
+                "code": "W",
+                "description": "Widowed"
+            },
+            {
+                "id": 47,
+                "type": "CIVIL_STATUS",
+                "code": "O",
+                "description": "Others"
+            },
+            {
+                "id": 48,
+                "type": "PASSWORD_HINT",
+                "code": "H01",
+                "description": "What is your Pet's Name?"
+            },
+            {
+                "id": 49,
+                "type": "PASSWORD_HINT",
+                "code": "H02",
+                "description": "What was the name of your first school?"
+            },
+            {
+                "id": 50,
+                "type": "PASSWORD_HINT",
+                "code": "H03",
+                "description": "Who was your childhood hero?"
+            },
+            {
+                "id": 51,
+                "type": "PASSWORD_HINT",
+                "code": "H04",
+                "description": "What is your favorite pastime?"
+            },
+            {
+                "id": 52,
+                "type": "PASSWORD_HINT",
+                "code": "H05",
+                "description": "What is your all-time favorite sports team?"
+            },
+            {
+                "id": 53,
+                "type": "PASSWORD_HINT",
+                "code": "H06",
+                "description": "What is your father's middle name?"
+            },
+            {
+                "id": 54,
+                "type": "PASSWORD_HINT",
+                "code": "H07",
+                "description": "What was your high school mascot?"
+            },
+            {
+                "id": 55,
+                "type": "PASSWORD_HINT",
+                "code": "H08",
+                "description": "What make was your first car or bike?"
+            },
+            {
+                "id": 56,
+                "type": "PASSWORD_HINT",
+                "code": "H09",
+                "description": "Where did you meet your spouse?"
+            },
+            {
+                "id": 57,
+                "type": "PASSWORD_HINT",
+                "code": "H10",
+                "description": "What is your mother's maiden name?"
+            },
+            {
+                "id": 58,
+                "type": "PASSWORD_HINT",
+                "code": "H11",
+                "description": "Others"
+            },
+            {
+                "id": 59,
+                "type": "CAIF_EMPLOYMENT_TYPE",
+                "code": "OT",
+                "description": "Others"
+            }
+        ]
+      '''
+    }
+  }
+}

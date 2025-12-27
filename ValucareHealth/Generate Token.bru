@@ -1,0 +1,22 @@
+meta {
+  name: Generate Token
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{g_valucare_base}}/api/generate-token
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "username":"VCMNU$ySt3m@2024",
+      "password":"C4Xhkim8RO9XyCX4"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

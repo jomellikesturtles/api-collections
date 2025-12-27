@@ -1,0 +1,54 @@
+meta {
+  name: get details
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/list/{{listId}}
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  based from
+  
+  https://developers.themoviedb.org/3/lists/get-list-details
+}
+
+example {
+  name: get details
+  
+  request: {
+    url: {{baseUrl}}/list/{{listId}}
+    method: GET
+    mode: none
+  }
+  
+  response: {
+    body: {
+      type: text
+      content: '''
+        {
+            "createdBy": "",
+            "description": "",
+            "favoriteCount": 41,
+            "id": "adsad",
+            "itemCount": 46,
+            "iso_639_1": "en",
+            "name": "The Marvel Universe",
+            "imagePath": "/6KhhINGLbwzylPdRGqu4JxtzAJ3.jpg",
+            "items": [
+                {
+        
+                }
+            ]
+        }
+      '''
+    }
+  }
+}

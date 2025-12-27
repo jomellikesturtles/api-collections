@@ -1,0 +1,30 @@
+meta {
+  name: addOneAppointment
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8080/pulag/appointment/save
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "name": "bry",
+      "age": 11,
+      "gender": "M",
+      "contactNumber": 9661122334,
+      "address": "tarlac",
+      "status": "PENDING",
+      "date": "2023-05-23",
+      "organizer": {
+          "id": 1
+      }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

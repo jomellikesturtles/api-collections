@@ -1,0 +1,125 @@
+meta {
+  name: SUBMIT REGISTRATION
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{host}}/dkyc/api/submit
+  body: json
+  auth: inherit
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+      "rootRegReferenceNo": "{{reg_reference_no}}",
+      "consent": {
+          "regReferenceNo": "{{reg_reference_no}}",
+          "consent": "Y"
+      },
+      "accountDetails": {
+          "applicationType": "IND",
+          "username": "test12",
+          "password": "testtest12",
+          "passwordHint": "test",
+          "passwordHintAnswer": "testing aha",
+          "tradingPIN": "123456",
+          "email": "test@mail.com",
+          "mobileCountryCode": "+63",
+          "mobilePhoneNumber": "+639190013104",
+          "salesPersonCode": "TST",
+          "salesPerson": "test",
+          "salesPersonEmail": "test@mail.com",
+          "regReferenceNo": "{{reg_reference_no}}"
+      },
+      "clientDetails": {
+          "accountType": "R",
+          "firstname": "test",
+          "lastname": "test",
+          "dateOfBirth": "1992-07-12",
+          "countryOfBirth": "PH",
+          "gender": "M",
+          "civilStatus": "S",
+          "nationality": "PHILIPPINES",
+          "mothersMaidenName": "test test test",
+          "tin": "123456789000",
+          "presentAddressCountry": "PH",
+          "presentAddress": "BGC, Taguig",
+          "isPermanentAddressSameWithPresent": "Y",
+          "isMailingAddressSameWithPresentAddress": "N",
+          "employmentStatus": "EM",
+          "natureOfWorkBusiness": "IT",
+          "employmentPosition": "Software Engineer",
+          "regReferenceNo": "{{reg_reference_no}}"
+      },
+      "investorProfile": {
+          "regReferenceNo": "{{reg_reference_no}}",
+          "sourceOfFunds": [
+              "P",
+              "F"
+          ],
+          "investmentObjective": [
+              "G",
+              "Q"
+          ],
+          "annualIncome": "A4",
+          "assets": "A4",
+          "netWorth": "A4",
+          "bankCode": "BDOTEST",
+          "bankName": "BDO",
+          "bankBranch": "BDO MAKATI",
+          "bankAccountNumber": "1234567",
+          "bankAccountName": "John Doe",
+          "beneficiaryFirstname": "Jane",
+          "beneficiaryMiddlename": "A",
+          "beneficiaryLastname": "Doe",
+          "suffix": null,
+          "beneficiaryRelationship": "Wife",
+          "beneficiaryAddress": "MAKATI",
+          "beneficiaryContactNumber": "6391912345678",
+          "disclosureGovernmentEmployee": "Y",
+          "governmentPosition": "Officer In Charge",
+          "governmentAgencyOffice": "Bureau of Immigration",
+          "disclosureRelatedPerson": "N",
+          "nameOfRelatedPerson": null,
+          "relationship": null,
+          "companyName": null,
+          "relatedPersonPositionDesignation": null,
+          "disclosureListedCompany": "N",
+          "listedCompanyName": null,
+          "listedCompanyPositionDesignation": null,
+          "disclosureBroker": "N",
+          "brokerCompanyName": null,
+          "brokerPositionDesignation": null
+      },
+      "fatca": {
+          "regReferenceNo": "{{reg_reference_no}}",
+          "usCitizen": "Y",
+          "usPermanentResident": "Y",
+          "usBorn": "Y",
+          "usResident": "Y",
+          "currentUsResidenceAddress": "Y",
+          "currentUsMailingAddress": "Y",
+          "currentUsTelephoneNumber": "Y",
+          "issuedTransferFundToUSAccountMaintained": "Y",
+          "issuedPowerOfAttorneyWithUSAddress": "Y",
+          "haveInCaseOfOrHoldMailAddress": "Y",
+          "usPerson": "N",
+          "form": null
+      }
+  }
+}
+
+script:pre-request {
+  var uuid = require('uuid'); 
+  var myUUID = uuid.v4();
+  bru.setEnvVar("reg_reference_no", myUUID);
+}
+
+settings {
+  encodeUrl: true
+}

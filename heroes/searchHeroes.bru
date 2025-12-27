@@ -1,0 +1,20 @@
+meta {
+  name: searchHeroes
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:8080/search?roles=killer&name=inv
+  body: none
+  auth: inherit
+}
+
+params:query {
+  roles: killer
+  name: inv
+}
+
+settings {
+  encodeUrl: true
+}

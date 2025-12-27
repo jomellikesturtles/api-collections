@@ -1,0 +1,15 @@
+meta {
+  name: Get Country by code
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{host}}/dkyc/resource/api/country/code/PH
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

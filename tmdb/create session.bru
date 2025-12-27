@@ -1,0 +1,25 @@
+meta {
+  name: create session
+  type: http
+  seq: 4
+}
+
+post {
+  url: https://api.themoviedb.org/3/authentication/session/new?api_key=a636ce7bd0c125045f4170644b4d3d25
+  body: json
+  auth: inherit
+}
+
+params:query {
+  api_key: a636ce7bd0c125045f4170644b4d3d25
+}
+
+body:json {
+  {
+    "request_token": "d07a540117dba632f4cb4ac2e7d95e1729d673e7"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

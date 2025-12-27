@@ -1,0 +1,19 @@
+meta {
+  name: mappings
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{e_base_url}}/mdb/actuator/mappings
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  based from TMDB
+}

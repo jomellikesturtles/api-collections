@@ -1,0 +1,20 @@
+meta {
+  name: movie account states
+  type: http
+  seq: 5
+}
+
+get {
+  url: https://api.themoviedb.org/3/movie/857/account_states?api_key=a636ce7bd0c125045f4170644b4d3d25&session_id={{sessionId}}
+  body: none
+  auth: inherit
+}
+
+params:query {
+  api_key: a636ce7bd0c125045f4170644b4d3d25
+  session_id: {{sessionId}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,129 @@
+meta {
+  name: get movie reviews
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/movie/{{movieId}}/reviews
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ~page: 1
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Description - gets comments
+}
+
+example {
+  name: movie reviews v1
+  
+  request: {
+    url: {{baseUrl}}/movie/{{movieId}}/comments
+    method: GET
+    mode: none
+    params:query: {
+      ~page: 1
+    }
+  }
+  
+  response: {
+    status: {
+      code: OK
+      text: 200
+    }
+  
+    body: {
+      type: text
+      content: '''
+        
+        {
+            "page": 1,
+            "totalResults": 1,
+            "totalPages": 1,
+            "data": [
+                {
+                    "id": "5b33de540e0a26401c01bd77",
+                    "content": "nice thing\n10/10",
+                    "rating": 9.0,
+                    "accountId": "fdkjw",
+        			"created":"2018-06-27T18:58:28.809Z",
+        			"updated":"2019-01-19T03:16:49.323Z",
+                    "authorDetails": {
+                    	"avatarPath": "/4KVM1VkqmXLOuwj1jjaSdxbvBDk.jpg",
+                    	"name" : "John",
+                    	"username" : "wargamesaddict"
+                    }
+                }
+            ]
+        }
+      '''
+    }
+  }
+}
+
+example {
+  name: movie reviews v2
+  
+  request: {
+    url: {{baseUrl}}/movie/{{movieId}}/reviews
+    method: GET
+    mode: none
+    params:query: {
+      ~page: 1
+    }
+  }
+  
+  response: {
+    status: {
+      code: 
+      text: 200
+    }
+  
+    body: {
+      type: text
+      content: '''
+        {
+            "page": 1,
+            "totalResults": 1,
+            "totalPages": 1,
+            "data": [
+                {
+                    "id": "5b33de540e0a26401c01bd77",
+                    "content": "nice thing\n10/10",
+                    "rating": 9,
+                    "created": "2018-06-27T18:58:28.809Z",
+                    "updated": "2019-01-19T03:16:49.323Z",
+                    "likesNum": 33,
+                    "authorDetails": {
+                        "avatarPath": "/4KVM1VkqmXLOuwj1jjaSdxbvBDk.jpg",
+                        "name": "John",
+                        "username": "wargamesaddict"
+                    },
+                    "comments": [
+                        {
+                            "id": "6WQxxcxkGrT2aRwgKfQuXEYe",
+                            "content": "nice insight",
+                            "created": "2018-06-27T18:58:28.809Z",
+                            "updated": "2019-01-19T03:16:49.323Z",
+                            "authorDetails": {
+                                "avatarPath": "/ENBseDMHaeLr3QSQpUez7wsH.jpg",
+                                "name": "Peter",
+                                "username": "pmmeurthings"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+      '''
+    }
+  }
+}

@@ -1,0 +1,23 @@
+meta {
+  name: login
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{e_base_url}}/mdb/login
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "username": "hey",
+      "password": "-----BEGIN PGP MESSAGE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwcBMAyZQz2MYtCi3AQf/VrFCqDaQYKPwjEndx0y4MhR1CzOr2OlUPiwfG4rR\r\nSo8viXrz8iLKgIsk4bCNmECf1KHXc2Xa3Oq01gNSzLI1JhAp8oGY5q+U0S7b\r\nmYI1HraA2tVU0aZu4wkBnfdxqjNHCfHAfRSZsrzn0xkJ2Dmo7RtQCtILv10D\r\n5RptqawiX3jfjEdX8Mwbt1e27O6WbiZPFwRyLa2zCw/QoO7qwQaRVh7xwd4s\r\niYwu01KVATyuxv+y7vUsQgRa6SPJfDQ6ZpiCH+keziQBvF7OjA3MHAjdGc1a\r\nIUW+k0j6XLWQv6jxVR888D1+W1Kh/0Gvo9bwTEeT6lqDvRAou0rf9du1E6fa\r\nwNJAAW53fXw2LwwuYfCQM0CwhDK5ymPoA8IAen+Q7BLq6p/jJ8dL5V2f2ziF\r\nqyzzsaWenw8BhNwXDjP5GiZGePnDGA==\r\n=FMM0\r\n-----END PGP MESSAGE-----\r\n"
+  } 
+  
+}
+
+settings {
+  encodeUrl: true
+}

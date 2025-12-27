@@ -1,0 +1,28 @@
+meta {
+  name: getBookmark
+  type: http
+  seq: 14
+}
+
+get {
+  url: http://localhost:8080/bookmark/getBookmark?bookmarkId=3
+  body: json
+  auth: inherit
+}
+
+params:query {
+  bookmarkId: 3
+}
+
+body:json {
+  [{
+  "title":"Saving Private Ryan",
+  "tmdbId":857,
+  "imdbId":"tt0120815",
+  "year":1998
+  }]
+}
+
+settings {
+  encodeUrl: true
+}
