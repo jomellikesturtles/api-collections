@@ -1,0 +1,20 @@
+meta {
+  name: Browse media catalog
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{e_admin_bff_base_url}}/users/{{g_user_id}}
+  body: none
+  auth: inherit
+}
+
+vars:pre-request {
+  g_user_id: 123123-123123
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

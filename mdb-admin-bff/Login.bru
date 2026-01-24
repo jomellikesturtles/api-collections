@@ -1,0 +1,32 @@
+meta {
+  name: Login
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{e_admin_bff_base_url}}/auth/login
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "username":"user0",
+    "password":"asd"
+  }
+}
+
+script:post-response {
+  function onResponse(res) {
+    let responseBody = res.getBody();
+    bru.setVar("C_BEARER_TOKEN", responseBody.token);
+  }
+  onResponse(res);
+  
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

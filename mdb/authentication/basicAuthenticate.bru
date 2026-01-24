@@ -1,0 +1,23 @@
+meta {
+  name: basicAuthenticate
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8081/mdb/basicAuthenticate
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "userName":"testuser",
+      "password":"password123"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

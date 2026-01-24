@@ -5,7 +5,7 @@ meta {
 }
 
 get {
-  url: {{baseUrl}}/movie/{{movieId}}/reviews
+  url: {{e_mdb_bff_base_url}}/mdb/media/{{g_media_id}}/reviews
   body: none
   auth: inherit
 }
@@ -16,6 +16,7 @@ params:query {
 
 settings {
   encodeUrl: true
+  timeout: 0
 }
 
 docs {
@@ -43,7 +44,7 @@ example {
     body: {
       type: text
       content: '''
-        
+                
         {
             "page": 1,
             "totalResults": 1,
@@ -83,7 +84,7 @@ example {
   
   response: {
     status: {
-      code: 
+      code: 200
       text: 200
     }
   

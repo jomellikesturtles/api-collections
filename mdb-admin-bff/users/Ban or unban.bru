@@ -1,0 +1,16 @@
+meta {
+  name: Ban or unban
+  type: http
+  seq: 1
+}
+
+patch {
+  url: {{e_admin_bff_base_url}}/users/{{g_user_id}}
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

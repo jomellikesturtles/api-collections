@@ -1,0 +1,34 @@
+meta {
+  name: broadcast
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{e_admin_bff_base_url}}/notifications/broadcast
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "title": "New app!",
+    "message": "Download new app at google.com",
+    "channel": " // EMAIL, PUSH, IN_APP",
+    "targetGroup": "// ALL_USERS, PREMIUM_USERS, ADMINS"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
+
+docs {
+  {
+  "title": "",
+   "message":"",
+    "channel":" // EMAIL, PUSH, IN_APP",
+    "targetGroup": "// ALL_USERS, PREMIUM_USERS, ADMINS"
+  }
+}

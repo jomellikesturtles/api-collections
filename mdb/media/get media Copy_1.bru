@@ -5,13 +5,14 @@ meta {
 }
 
 get {
-  url: {{baseUrl}}/movie/{{movieId}}
+  url: {{baseUrl}}/movie/{{g_media_id}}
   body: none
   auth: inherit
 }
 
 settings {
   encodeUrl: true
+  timeout: 0
 }
 
 docs {

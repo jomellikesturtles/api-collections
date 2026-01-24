@@ -1,0 +1,23 @@
+meta {
+  name: Hello - WS
+  type: ws
+  seq: 20
+}
+
+ws {
+  url: ws://localhost:8080/mdb/gs-guide-websocket
+  body: ws
+  auth: inherit
+}
+
+body:ws {
+  name: message 1
+  content: '''
+    SUBSCRIBE
+    id:sub-version
+    destination:/topic/version
+    
+    ^@
+    
+  '''
+}

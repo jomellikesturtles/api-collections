@@ -1,0 +1,23 @@
+meta {
+  name: echo websocket org - WS
+  type: ws
+  seq: 11
+}
+
+ws {
+  url: wss://echo.websocket.org/
+  body: ws
+  auth: inherit
+}
+
+headers {
+  : 
+}
+
+body:ws {
+  name: message 1
+  type: json
+  content: '''
+    {"name":"WASSUzP"}
+  '''
+}

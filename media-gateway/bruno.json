@@ -6,12 +6,20 @@
     "node_modules",
     ".git"
   ],
-  "size": 0,
-  "filesCount": 0,
+  "size": 0.00030994415283203125,
+  "filesCount": 1,
   "protobuf": {
     "protoFiles": [
       {
         "path": "../../workspaces/mdb/media-data-gateway-service/src/main/proto/HelloService.proto",
+        "type": "file"
+      },
+      {
+        "path": "../../workspaces/mdb/media-data-gateway-service/src/main/proto/MovieService.proto",
+        "type": "file"
+      },
+      {
+        "path": "../../workspaces/mdb/media-data-gateway-service/src/main/proto/TorrentService.proto",
         "type": "file"
       }
     ]

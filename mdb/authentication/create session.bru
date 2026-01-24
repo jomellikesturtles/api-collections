@@ -5,13 +5,14 @@ meta {
 }
 
 get {
-  url: {{e_base_url}}/basicAuthenticate
+  url: {{e_mdb_bff_base_url}}/basicAuthenticate
   body: json
   auth: inherit
 }
 
 settings {
   encodeUrl: true
+  timeout: 0
 }
 
 docs {
@@ -38,7 +39,7 @@ example {
   
   response: {
     status: {
-      code: 
+      code: 200
       text: 200
     }
   

@@ -1,15 +1,16 @@
 meta {
-  name: New Request_1
+  name: hello
   type: http
-  seq: 20
+  seq: 2
 }
 
 get {
-  url: 
+  url: {{e_media_gateway_base_url}}
   body: none
   auth: inherit
 }
 
 settings {
   encodeUrl: true
+  timeout: 0
 }

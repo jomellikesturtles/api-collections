@@ -1,0 +1,30 @@
+meta {
+  name: toggle fav
+  type: http
+  seq: 8
+}
+
+put {
+  url: {{e_base_url}}/mdb/media/{{g_media_id}}/favorite
+  body: json
+  auth: inherit
+}
+
+params:query {
+  ~: 
+}
+
+body:json {
+  {
+      "action":"ADD"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
+
+docs {
+  based from TMDB
+}

@@ -1,7 +1,7 @@
 meta {
   name: employees
   type: http
-  seq: 17
+  seq: 21
 }
 
 get {
@@ -16,6 +16,7 @@ headers {
 
 settings {
   encodeUrl: true
+  timeout: 0
 }
 
 docs {
@@ -32,6 +33,11 @@ example {
   }
   
   response: {
+    status: {
+      code: 200
+      text: OK
+    }
+  
     body: {
       type: text
       content: '''

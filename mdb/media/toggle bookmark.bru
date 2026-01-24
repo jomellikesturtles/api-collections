@@ -5,7 +5,7 @@ meta {
 }
 
 put {
-  url: {{e_base_url}}/media/78988/bookmark
+  url: {{e_base_url}}/mdb/media/{{g_media_id}}/bookmark
   body: json
   auth: inherit
 }
@@ -16,12 +16,13 @@ params:query {
 
 body:json {
   {
-      "action":"add"
+      "action":"ADD"
   }
 }
 
 settings {
   encodeUrl: true
+  timeout: 0
 }
 
 docs {

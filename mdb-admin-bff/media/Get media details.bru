@@ -1,0 +1,20 @@
+meta {
+  name: Get media details
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{e_admin_bff_base_url}}/media/{{g_media_id}}
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VyMCIsInJvbGVzIjpbIlJPTEVfVVNFUiIsIlJPTEVfQURNSU4iXSwiaWF0IjoxNzY5MTQ3ODkyLCJleHAiOjE3NjkyMzQyOTJ9.wrboxfJuyq8L6sw76anixn5pFfufoMKcB0lJOvuv9_67mCv9CAGNyHcLyJcFHVDOPsUlBAEjM6SM44DEZ4NtUA
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

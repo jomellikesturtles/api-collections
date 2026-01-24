@@ -1,0 +1,26 @@
+meta {
+  name: Get list of users
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{e_admin_bff_base_url}}/users/?page=1&limit=20
+  body: none
+  auth: inherit
+}
+
+params:query {
+  page: 1
+  limit: 20
+  ~search: jojojojo
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VyMCIsInJvbGVzIjpbIlJPTEVfVVNFUiIsIlJPTEVfQURNSU4iXSwiaWF0IjoxNzY5MTQ4MTQxLCJleHAiOjE3NjkyMzQ1NDF9.g6kDYJ8TS5V_FZgRR0uA3HFue9UEcd2w_SAVjMNxdfn-aQlwQZGR1APYz57cBm4Zo9vT1s7ZfC7KRwS-nXfwWg
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

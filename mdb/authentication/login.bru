@@ -1,11 +1,11 @@
 meta {
   name: login
   type: http
-  seq: 3
+  seq: 5
 }
 
 post {
-  url: {{e_base_url}}/mdb/login
+  url: {{e_mdb_bff_base_url}}/mdb/login
   body: json
   auth: inherit
 }
@@ -20,4 +20,5 @@ body:json {
 
 settings {
   encodeUrl: true
+  timeout: 0
 }

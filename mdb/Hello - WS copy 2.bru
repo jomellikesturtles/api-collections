@@ -1,0 +1,19 @@
+meta {
+  name: Hello - WS copy 2
+  type: ws
+  seq: 13
+}
+
+ws {
+  url: ws://localhost:8080/topic/version
+  body: ws
+  auth: inherit
+}
+
+body:ws {
+  name: message 1
+  type: json
+  content: '''
+    {"message":"WASzSxxhhUP"}
+  '''
+}

@@ -1,0 +1,16 @@
+meta {
+  name: Create new media
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{e_admin_bff_base_url}}/media/{{g_media_id}}
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,26 @@
+meta {
+  name: register
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8081/mdb/register
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "userName": "myusername2",
+      "password": "-----BEGIN PGP MESSAGE-----wcBMAyZQz2MYtCi3AQf9HMaoM78c8aIRjg9W+yzDZsznpQW1wtpxt0nNrM/Qq0y5rKOUMVJ6ffM0ev+06iDl3sHzvRjTqqoVBzl6FJHiMqM55leya0e9b2RsIr7406el0jt+Da5Xxsuz3VtXBNPD2ONz+RAvgWsiikkiRpQ8JBnWPLSvau1CYf+CYOoMj1VWGztazmgN+EFLy706KChZYgnVjjziQI+q+a7pI1AimTfgHEoQgyKocs8AWhj+gLInbEBqAl9LuQTc2x+RiqOqJBW4H/8OUmuVdcW5Uwsw5reTChKs1Xr+02otHbqHMJkLvnkUzr5W3spw6+ECX0ocS8eEj4/Ce9ExuHDewRzEYtI0AZKmZkPjLAxxDiRvAyD53wG8uKNk+uZ7hQBgDfJ/3tJrMeVYroqzJ7QU+ZV9z7UI+yofKA===O2Gv-----END PGP MESSAGE-----",
+      "email": "email@gmail.com",
+      "firstName": "abraham",
+      "lastName": "lincoln"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

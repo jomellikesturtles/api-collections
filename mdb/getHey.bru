@@ -1,11 +1,11 @@
 meta {
   name: getHey
   type: http
-  seq: 16
+  seq: 20
 }
 
 get {
-  url: {{e_base_url}}/profile/getHey
+  url: {{e_base_url}}/mdb/profile/getHey
   body: none
   auth: inherit
 }
@@ -16,6 +16,7 @@ headers {
 
 settings {
   encodeUrl: true
+  timeout: 0
 }
 
 docs {
@@ -32,6 +33,11 @@ example {
   }
   
   response: {
+    status: {
+      code: 200
+      text: OK
+    }
+  
     body: {
       type: text
       content: '''

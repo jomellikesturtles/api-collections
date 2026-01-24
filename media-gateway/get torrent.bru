@@ -1,0 +1,23 @@
+meta {
+  name: get torrent
+  type: grpc
+  seq: 3
+}
+
+grpc {
+  url: {{e_media_gateway_base_url}}
+  method: /movie.TorrentService/GetTorrent
+  body: grpc
+  protoPath: ../../workspaces/mdb/media-data-gateway-service/src/main/proto/TorrentService.proto
+  auth: none
+  methodType: unary
+}
+
+body:grpc {
+  name: message 1
+  content: '''
+    {
+      "imdb_id": "{{g_imdb_id}}"
+    }
+  '''
+}
